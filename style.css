@@ -1,0 +1,19 @@
+body {
+    font-family: 'Arial', sans-serif;
+}
+
+section {
+    scroll-margin-top: 70px; /* for navbar anchor links */
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #0d6efd;
+}
+
+.carousel-item {
+    min-height: 150px;
+}
